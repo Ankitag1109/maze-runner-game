@@ -1,0 +1,22 @@
+@media (max-width: 768px) {
+  h1 {
+    font-size: 1.8rem;
+  }
+
+  .info {
+    flex-direction: column;
+    gap: 10px;
+  }
+}
+
+@media (max-width: 480px) {
+  .cell {
+    width: 28px;
+    height: 28px;
+  }
+
+  #maze {
+    gap: 3px;
+    padding: 10px;
+  }
+}

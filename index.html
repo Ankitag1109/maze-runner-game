@@ -1,0 +1,39 @@
+<!DOCTYPE html>
+<html lang="en">
+  <head>
+    <meta charset="UTF-8" />
+    <title>Maze Runner Game</title>
+    <link rel="stylesheet" href="css/style.css" />
+    <link rel="stylesheet" href="css/maze.css" />
+    <link rel="stylesheet" href="css/responsive.css" />
+  </head>
+  <body>
+    <h1>Maze Runner 🧩</h1>
+
+    <!-- Overlay Start / Pause Screen -->
+    <div id="overlay" class="overlay active">
+      <h2>Maze Runner</h2>
+      <button onclick="startGame()">Start Game</button>
+    </div>
+
+    <div class="info">
+      <span id="level">Level: 1</span>
+      <span id="timer">Time: 0s</span>
+      <button onclick="resetGame()">Restart</button>
+      <button id="themeBtn" onclick="toggleTheme()">🌙 / ☀️ Theme</button>
+    </div>
+
+    <div id="maze"></div>
+    <p class="hint">Use Arrow Keys ⬆⬇⬅➡ to move</p>
+
+    <!-- JS Files -->
+    <script src="utils/constants.js"></script>
+    <script src="utils/helpers.js"></script>
+    <script src="js/mazeData.js"></script>
+    <script src="js/player.js"></script>
+    <script src="js/gameLogic.js"></script>
+    <script src="js/controls.js"></script>
+    <script src="js/timer.js"></script>
+    <script src="js/main.js"></script>
+  </body>
+</html>
